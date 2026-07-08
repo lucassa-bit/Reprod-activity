@@ -1,14 +1,17 @@
-# Mapping the Boundaries of AI-Driven Requirements Clarification
+# ⚠️ IMPORTANT NOTICE — COURSEWORK COPY / PLEASE DISREGARD
 
-> Replication package for an empirical study on how an AI agent challenges the
-> completeness, clarity, and business logic of natural-language **User Stories**.
-> Submitted to **ICSE 2026**.
-
-This repository contains the full experimental pipeline — inputs, execution
-scripts, raw AI outputs, expert evaluation artifacts, and consolidated results —
-needed to reproduce and inspect the study.
+> **This repository is a copied working snapshot created exclusively for an assignment in a university course.**
+>
+> It is **not the official or canonical repository** of the research project, and it must not be treated as the final replication package, an archival research artifact, or an official publication resource.
+>
+> The related manuscript is **currently under submission and has not yet been accepted or published**. Consequently, the materials available here may be incomplete, outdated, provisional, or inconsistent with the final submitted version.
+>
+> **Please disregard this repository for purposes of citation, peer review, research evaluation, replication, comparison, authorship attribution, or reuse.**
+>
+> The presence of files, results, scripts, datasets, or documentation in this repository does not indicate that they represent the final version of the study. This repository exists solely to document coursework activities conducted as part of a university discipline.
 
 ---
+
 
 ## 1. Overview
 
